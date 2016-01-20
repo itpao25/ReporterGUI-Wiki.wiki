@@ -9,8 +9,8 @@ reportcli <player name> <motivation>  | ReporterGUI.usagecli
 
 Command  | Permission
 ------------- | -------------
-reporterGUI view <player name>  | ReporterGUI.view
-reporterGUI view-id <id>  | ReporterGUI.view
-reporterGUI delete <id>  | ReporterGUI.delete
-reporterGUI clear <name player> | ReporterGUI.clear
-reporterGUI complete <id> <br /> reporterGUI waiting <id> | ReporterGUI.status
+reporterGUI view &#60;player name&#62;  | ReporterGUI.view
+reporterGUI view-id &#60;id&#62;  | ReporterGUI.view
+reporterGUI delete &#60;id&#62;  | ReporterGUI.delete
+reporterGUI clear &#60;name player&#62; | ReporterGUI.clear
+reporterGUI complete &#60;id&#62; <br /> reporterGUI waiting &#60;id&#62;| ReporterGUI.status
