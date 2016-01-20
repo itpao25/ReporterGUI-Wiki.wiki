@@ -13,5 +13,4 @@ reporterGUI view <player name>  | ReporterGUI.view
 reporterGUI view-id <id>  | ReporterGUI.view
 reporterGUI delete <id>  | ReporterGUI.delete
 reporterGUI clear <name player> | ReporterGUI.clear
-reporterGUI complete <id> 
-ReporterGUI waiting <id> | ReporterGUI.status
+reporterGUI complete <id> <br /> reporterGUI waiting <id> | ReporterGUI.status
