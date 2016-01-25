@@ -17,6 +17,12 @@ reporterGUI complete &#60;id&#62; <br /> reporterGUI waiting &#60;id&#62;| Repor
 reporterGUI list | ReporterGUI.list | List of the last 20 reports
 reporterGUI reload | ReporterGUI.reload | Reload configuration
 reporterGUI debug [on / off] | ReporterGUI.debug | Enable or disable debug mode for find errors
+## Notes
+Command  | Permission | Description
+------------- | ------------- | ---------------
+reporterGUI note add &#60;report id&#62; &#60;text&#62;  | ReporterGUI.note | Insert a new note for report using id
+reporterGUI note delete &#60;report id&#62; &#60;note id&#62;  | ReporterGUI.note | Delete a note using id
+reporterGUI note list &#60;report id&#62; | ReporterGUI.note | View all report for report 
 
 ## Staff permissions
 
