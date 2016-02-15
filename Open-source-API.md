@@ -1,6 +1,3 @@
-## API pubblic ReporterGUI
-### You can use this for your personal plugin
-
 ReporterGUI is plugin for Bukkit / Spigot, compatible with version 1.7 / 1.8.
 You can use this API for your personal plugin, using public classes provided by this page.
 
