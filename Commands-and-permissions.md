@@ -27,7 +27,7 @@ reporterGUI note list &#60;report id&#62; | ReporterGUI.note | View all report f
 ## Search
 Command  | Permission | Description
 ------------- | ------------- | ---------------
-reporterGUI search [-p] &#60;text&#62;  | ReporterGUI.search | Search report using text
+reporterGUI search [-p] [page] &#60;text&#62;  | ReporterGUI.search | Search report using text
 
 ## Staff permissions
 
