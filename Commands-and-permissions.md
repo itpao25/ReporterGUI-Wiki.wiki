@@ -37,3 +37,6 @@ ReporterGUI.receive | Permission to receive reports
 ReporterGUI.exempt | Permission for ignore reports from players
 ReporterGUI.bypasscooldown | Bypass waiting time between two reports. (ideal for VIP or staff)
 ReporterGUI.exemptchatfilter | Bypass blacklist word on the chat.
+ReporterGUI.view | Permission for view all report through command in-game
+ReporterGUI.view.join | Permission for view stats of player when join on the server
+ReporterGUI.joinsilence | Permission for join in silence mode (whitout view stats of player)
