@@ -3,7 +3,7 @@ These examples can be set via [https://gist.github.com/itpao25/0885f3a9875bbcfc1
 ***
 
 
-### Actions
+## Actions
 
 * **close** - this action allows you to close the gui, then return to game
 
@@ -31,10 +31,21 @@ These examples can be set via [https://gist.github.com/itpao25/0885f3a9875bbcfc1
      amout: 2
  ```
 
-### Item & lore
+## Item & lore
 You can customize the items, through lore and id. <br />
 Reportergui also supports sub id, eg _35:14_ for colored wool
 
 ![](http://i.imgur.com/IQJCQ38.png)
-### Reason
-With the type of action _report_, it's possible set a motivation for the report
+## Reason
+With the type of action _report_, it's possible set a motivation for the report<br />
+Example:
+`motivation: Usage killaura`<br />
+### Variable for report
+
+* %playertarget% - returns with the name of the player reported
+* %fromplayer% - returns with the name of the player who excute the report
+* %reason% - returns with the reason of the report
+* %coord_from% - returns with coordinates of the player who excute the report
+* %coord_reported% - if the player reported is online, returns with it coordinates
+Example:
+`motivation: Player %playertarget% is doing a grief (%coord_reported%)`
