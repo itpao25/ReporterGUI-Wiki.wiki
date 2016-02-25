@@ -1,5 +1,5 @@
 ## Sample configurations for the items in the gui
-These examples can be set via [https://gist.github.com/itpao25/0885f3a9875bbcfc1ef6#file-config-yml-L46](config.yml), under the heading "item"
+These examples can be set via [https://gist.github.com/itpao25/0885f3a9875bbcfc1ef6#file-config-yml-L46](https://gist.github.com/itpao25/0885f3a9875bbcfc1ef6#file-config-yml-L46), under the heading "item"
 ***
 
 
