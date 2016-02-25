@@ -47,5 +47,6 @@ Example:
 * %reason% - returns with the reason of the report
 * %coord_from% - returns with coordinates of the player who excute the report
 * %coord_reported% - if the player reported is online, returns with it coordinates
+<br />
 Example:
 `motivation: Player %playertarget% is doing a grief (%coord_reported%)`
