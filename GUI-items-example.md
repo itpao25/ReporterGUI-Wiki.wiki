@@ -1,0 +1,40 @@
+## Sample configurations for the items in the gui
+These examples can be set via [https://gist.github.com/itpao25/0885f3a9875bbcfc1ef6#file-config-yml-L46](config.yml), under the heading "item"
+***
+
+
+### Actions
+
+* **close** - this action allows you to close the gui, then return to game
+
+ ```
+   close: 
+     slot: 26
+     action: close 
+     name: '&c&lClose'
+     lore:
+     - '&cBack to the game'
+     id: '35:14'
+     amout: 0
+ ```
+* **report** - send a report (default)
+
+ ```
+   use-killaura: 
+     slot: 0
+     action: report
+     name: '&c&o&lUsing killaura'
+     lore:
+     - '&c>&9>&c> &2&oReport this player for use killaura'
+     id: 347
+     enchant: KNOCKBACK, 2
+     amout: 2
+ ```
+
+### Item & lore
+You can customize the items, through lore and id. <br />
+Reportergui also supports sub id, eg _35:14_ for colored wool
+
+![](http://i.imgur.com/IQJCQ38.png)
+### Reason
+With the type of action _report_, it's possible set a motivation for the report
