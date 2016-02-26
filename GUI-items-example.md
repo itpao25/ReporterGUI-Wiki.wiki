@@ -43,10 +43,12 @@ Example:
 ### Variable for report
 
 * %playertarget% - returns with the name of the player reported
-* %fromplayer% - returns with the name of the player who excute the report
+* %fromplayer% - returns with the name of the player who execute the report
 * %reason% - returns with the reason of the report
-* %coord_from% - returns with coordinates of the player who excute the report
+* %coord_from% - returns with coordinates of the player who execute the report
 * %coord_reported% - if the player reported is online, returns with it coordinates
+* %world_reported% - if the player reported is online, returns with the name of world where is the player
+* %world_from% - returns with the name of world where is the player who execute the report
 
 <br />
 Example:
