@@ -14,7 +14,7 @@ reporterGUI view-id &#60;id&#62;  | ReporterGUI.view | View information for repo
 reporterGUI delete &#60;id&#62;  | ReporterGUI.delete | Delete a report
 reporterGUI clear &#60;name player&#62; | ReporterGUI.clear | Delete all report for player (using username)
 reporterGUI complete &#60;id&#62; <br /> reporterGUI waiting &#60;id&#62;| ReporterGUI.status | Change reports status
-reporterGUI list [-sall] [page] | ReporterGUI.list | List of the last 20 reports<br /> Flag "-sall" display reports of all servers. Required permission: ReporterGUI.list.all
+reporterGUI list [-sall] [page] | ReporterGUI.list | List reports<br /> Flag "-sall" display reports of all servers. Required permission: ReporterGUI.list.all
 reporterGUI reload | ReporterGUI.reload | Reload configuration
 reporterGUI debug [on / off] | ReporterGUI.debug | Enable or disable debug mode for find errors
 ## Notes
