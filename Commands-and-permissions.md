@@ -26,11 +26,6 @@ reporterGUI note add &#60;report id&#62; &#60;text&#62;  | ReporterGUI.note | In
 reporterGUI note delete &#60;report id&#62; &#60;note id&#62;  | ReporterGUI.note | Delete a note using id
 reporterGUI note list &#60;report id&#62; | ReporterGUI.note | View all report for report 
 
-## Search
-Command  | Permission | Description
-------------- | ------------- | ---------------
-
-
 ## Staff permissions
 
 Permission | Description
