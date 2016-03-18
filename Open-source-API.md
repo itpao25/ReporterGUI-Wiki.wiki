@@ -17,7 +17,10 @@ report.excute();
 **List method**<br />
 
 `HashMap<String, Integer> usersTopApproved(boolean server)` list of players who have made most reports (approved reports) <br />
-`HashMap<String, Integer> usersTopReported(boolean server)` list of players which were reported more (approved reports) <br /><br />
+`HashMap<String, Integer> usersTopReported(boolean server)` list of players which were reported more (approved reports) <br />
+String -> Nickname of player<br />
+Integer -> Number of reports<br />
+<br />
 Note: `boolean server ` allows to return with the reports only from specific server ("server-name" in config.yml), false allows to return with the number of reports for all servers
 <br /><br />
 **Single method**<br />
