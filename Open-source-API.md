@@ -1,5 +1,6 @@
 You can use this API for your personal plugin, using public classes provided by this page.
 
+### Add a report
 First of all, you have to import classes:<br />
 `import it.itpao25.NMSReport.api.ReportManager;`
 
