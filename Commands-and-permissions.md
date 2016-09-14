@@ -20,6 +20,7 @@ reporterGUI clear &#60;name player&#62; | rrg.clear | Delete all report for play
 reporterGUI list [-sall] [page] | rrg.list | List reports<br /> Flag "-sall" display reports of all servers. Required permission: rrg.list.all
 reporterGUI search / s [-p] [page] &#60;text&#62;  | rrg.search | Search report using text
 reporterGUI history [today / yesterday / week / month] [page] | rrg.history | History of reports
+reporterGUI tp <id report> | rrg.tp | Teleport on report location
 reporterGUI reload | rrg.reload | Reload configuration
 reporterGUI debug [on / off] | rrg.debug | Enable or disable debug mode for find errors
 ### Change status of an report
