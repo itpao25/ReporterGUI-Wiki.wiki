@@ -1,5 +1,9 @@
 ## Users commands
 
+<br />
+**Note: all permissions can be "Reportergui.<perm>" or "rrg.<perm>"**
+<br /><br />
+
 Command  | Permission | Description
 ------------- | ------------- | ---------------
 report <player name>  | rrg.usage | Report player using GUI system
