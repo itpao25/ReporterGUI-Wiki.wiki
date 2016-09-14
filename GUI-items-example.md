@@ -1,9 +1,55 @@
+<br /><br />
 ## Sample configurations for the items in the gui
 These examples can be set via [https://gist.github.com/itpao25/0885f3a9875bbcfc1ef6#file-config-yml-L46](https://gist.github.com/itpao25/0885f3a9875bbcfc1ef6#file-config-yml-L46), under the heading "item"
 ***
 
+<br /><br />
+# Options
 
-## Actions
+## OPTION - General reports
+
+Users can report a problem without indicating the offending player.<br />
+Using the command `report *` will open the classic gui.<br />
+You can specify which items are to be displayed for this type of report using the option **report-general**.<br />
+
+**Example:**<br />
+
+```
+   grief-general:
+      slot: 4
+      motivation: 'grief in the world (%world_from%)'
+      action: report
+      report-general: true
+      name: '&e&o&lReport a grief'
+      permission: 'Reportergui.use'
+      lore:
+      - '&2Report a grief in the world'
+      itemtype: TNT
+      amout: 0
+ ```
+
+## OPTION - Saves the coordinates
+
+It's possibile save the coordinates where the player has sent the report.<br />
+Using the option **save-coords** it will be possible reach the coords where the player has set the report.<br />
+
+**Example:**<br />
+```
+   grief-general:
+      slot: 4
+      motivation: 'grief in the world (%world_from%)'
+      action: report
+      report-general: true
+      save-coords: true
+      name: '&e&o&lReport a grief'
+      permission: 'Reportergui.use'
+      lore:
+      - '&2Report a grief in the world'
+      itemtype: TNT
+      amout: 0
+ ```
+
+# Actions
 
 * **close** - this action allows you to close the gui, then return to game
 
@@ -31,7 +77,7 @@ These examples can be set via [https://gist.github.com/itpao25/0885f3a9875bbcfc1
      amout: 2
  ```
 
-## Item & lore
+# Item & lore
 You can customize the items, through lore and id. <br />
 Reportergui also supports sub id, eg _35:14_ for colored wool
 
