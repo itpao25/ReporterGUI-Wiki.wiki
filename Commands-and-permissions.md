@@ -16,7 +16,7 @@ command  | permission | description
 reporterGUI view &#60;player name&#62;  | rrg.view | View all report for user order by id desc
 reporterGUI view-id &#60;id&#62;  | rrg.view<br />rrg.view.other | View information for report
 reporterGUI delete &#60;id&#62;  | rrg.delete | Delete a report
-reporterGUI clear &#60;name player&#62; | rrg.clear | Delete all report for player (using username)
+reporterGUI clear &#60; -all &#124; --all-approved &#124; --all-declined &#124; --all-expired &#124; nickname &#62; | rrg.clear | Delete reports
 reporterGUI list [-sall] [page] | rrg.list | List reports<br /> Flag "-sall" display reports of all servers. Required permission: rrg.list.all
 reporterGUI search / s [-p] [page] &#60;text&#62;  | rrg.search | Search report using text
 reporterGUI history [today / yesterday / week / month] [page] | rrg.history | History of reports
