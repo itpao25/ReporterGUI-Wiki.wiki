@@ -17,7 +17,7 @@ reporterGUI view &#60;player name&#62;  | rrg.view | View all report for user or
 reporterGUI view-id &#60;id&#62;  | rrg.view<br />rrg.view.other | View information for report
 reporterGUI delete &#60;id&#62;  | rrg.delete | Delete a report
 reporterGUI clear &#60; -all &#124; --all-approved &#124; --all-declined &#124; --all-expired &#124; nickname &#124; -id &#62; | rrg.clear | Delete reports
-reporterGUI list [-sall] [page] | rrg.list | List reports<br /> Flag "-sall" display reports of all servers. Required permission: rrg.list.all
+reporterGUI list [-sall / -approved / -expired / -declined / -open ] [page] | rrg.list | List reports<br /> Flag "-sall" display reports of all servers. Required permission: rrg.list.all
 reporterGUI search / s [-p] [page] &#60;text&#62;  | rrg.search | Search report using text
 reporterGUI history [-sall] [today / yesterday / week / month] [page] | rrg.history | History of reports
 reporterGUI tp <id report> | rrg.tp | Teleport on report location
@@ -48,5 +48,6 @@ rrg.bypasscooldown | Bypass waiting time between two reports. (ideal for VIP or 
 rrg.exemptchatfilter | Bypass blacklist word on the chat.
 rrg.view | Permission for view all report through command in-game
 rrg.view.join | Permission for view stats of player when join on the server
+rrg.view.other | Permission for view info of all reports
 rrg.status | change the status of an report
 rrg.joinsilence | Permission for join in silence mode (whitout view stats of player)
