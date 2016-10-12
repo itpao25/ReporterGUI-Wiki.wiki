@@ -19,7 +19,7 @@ reporterGUI delete &#60;id&#62;  | rrg.delete | Delete a report
 reporterGUI clear &#60; -all &#124; --all-approved &#124; --all-declined &#124; --all-expired &#124; nickname &#62; | rrg.clear | Delete reports
 reporterGUI list [-sall] [page] | rrg.list | List reports<br /> Flag "-sall" display reports of all servers. Required permission: rrg.list.all
 reporterGUI search / s [-p] [page] &#60;text&#62;  | rrg.search | Search report using text
-reporterGUI history [today / yesterday / week / month] [page] | rrg.history | History of reports
+reporterGUI history [-sall] [today / yesterday / week / month] [page] | rrg.history | History of reports
 reporterGUI tp <id report> | rrg.tp | Teleport on report location
 reporterGUI reload | rrg.reload | Reload configuration
 reporterGUI debug [on / off] | rrg.debug | Enable or disable debug mode for find errors
