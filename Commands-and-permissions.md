@@ -46,8 +46,7 @@ rrg.receive | Permission to receive reports
 rrg.exempt | Permission for ignore reports from players
 rrg.bypasscooldown | Bypass waiting time between two reports. (ideal for VIP or staff)
 rrg.exemptchatfilter | Bypass blacklist word on the chat.
-rrg.view | Permission for view all report through command in-game
+rrg.view | Permission for view all report through command in-game (rrg view)
 rrg.view.join | Permission for view stats of player when join on the server
-rrg.view.other | Permission for view info of all reports
 rrg.status | change the status of an report
 rrg.joinsilence | Permission for join in silence mode (whitout view stats of player)
