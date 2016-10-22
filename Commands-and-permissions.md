@@ -26,7 +26,7 @@ reporterGUI debug [on / off] | rrg.debug | Enable or disable debug mode for find
 ### Change status of an report
 command  | permission | description
 ------------- | ------------- | ---------------
-reporterGUI solve &#60;id&#62; | rrg.status | set the status of an report as approved
+reporterGUI solve &#60;id&#62; | rrg.status | set the status of an report as solved
 reporterGUI open &#60;id&#62; | rrg.status | set the status of an report as reopened
 reporterGUI decline &#60;id&#62; | rrg.status | set the status of an report as declined
 reporterGUI expire &#60;id&#62; | rrg.status | set the status of an report as expired
