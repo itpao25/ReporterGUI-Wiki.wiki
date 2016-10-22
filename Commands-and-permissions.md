@@ -17,7 +17,7 @@ reporterGUI view &#60;player name&#62;  | rrg.view | View all report for user or
 reporterGUI view-id &#60;id&#62;  | rrg.view-id<br />rrg.view-id.other | View information for report
 reporterGUI delete &#60;id&#62;  | rrg.delete | Delete a report
 reporterGUI clear &#60; -all &#124; --all-solved &#124; --all-declined &#124; --all-expired &#124; nickname &#124; -id &#62; | rrg.clear | Delete reports
-reporterGUI list [-sall / -solved / -expired / -declined / -open ] [page] | rrg.list | List reports<br /> Flag "-sall" display reports of all servers. Required permission: rrg.list.all
+reporterGUI list [-sall] [ -solved / -expired / -declined / -open ] [page] | rrg.list | List reports<br /> Flag "-sall" display reports of all servers. Required permission: rrg.list.all
 reporterGUI search / s [-p] [page] &#60;text&#62;  | rrg.search | Search report using text
 reporterGUI history [-sall] [today / yesterday / week / month] [page] | rrg.history | History of reports
 reporterGUI tp <id report> | rrg.tp | Teleport on report location
