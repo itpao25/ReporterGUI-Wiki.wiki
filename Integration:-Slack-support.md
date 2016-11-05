@@ -1,5 +1,5 @@
 <br />
-## How to configure Reportergui with Stack?
+## How to configure Reportergui with Slack?
 1. Go here: https://my.slack.com/services/new/incoming-webhook and login into your Slack account
 2. Select your channel and go to next step (click the button submit)
 2. Copy your link "Webhook URL"
@@ -21,4 +21,4 @@ Example: <br />![ScreenShot](http://i.imgur.com/VZAKQmi.png)
      - 'Problem reported by [from]'
      - 'reason: [reason]'
 ```
-1. Start using Stack integration:<br /> ![Screenshot](http://i.imgur.com/QwvNS9q.png)
+1. Start using Slack integration:<br /> ![Screenshot](http://i.imgur.com/QwvNS9q.png)
