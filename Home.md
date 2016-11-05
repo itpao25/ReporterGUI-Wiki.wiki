@@ -1,3 +1,6 @@
-Welcome to the ReporterGUI wiki!
+Welcome to the ReporterGUI wiki!<br /><br />
 
-## Select a page  ------->
+![Screenshot](http://i.imgur.com/zOZnDFk.png)
+
+<br /<br />
+### Select a page  ------->
