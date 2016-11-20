@@ -30,8 +30,9 @@ rrg list [-sall] [ -solved / -expired / -declined / -open ] [page] | rrg.list | 
 rrg search / s [-p] [page] &#60;text&#62;  | rrg.search | Search report using text
 rrg history [-sall] [today / yesterday / week / month] [page] | rrg.history | History of reports
 rrg tp <id report> | rrg.tp | Teleport on report location
-rrg reload | rrg.reload | Reload configuration
-rrg debug [on / off] | rrg.debug | Enable or disable debug mode for find errors
+rrg reload| rrg.reload | Reload configuration
+rrg debug <on | off> | rrg.debug | Enable or disable debug mode for find errors
+rrg notify <on / off> | rrg.notiufy | Enable or disable chat notifications
 ### Change status of an report
 command  | permission | description
 ------------- | ------------- | ---------------
@@ -55,6 +56,6 @@ rrg.receive | Permission to receive reports
 rrg.exempt | Permission for ignore reports from players
 rrg.bypasscooldown | Bypass waiting time between two reports. (ideal for VIP or staff)
 rrg.exemptchatfilter | Bypass blacklist word on the chat.
-rrg.view.join | Permission for view stats of player when join on the server
+rrg.view-join.own | Permission for view own stats of the player
+rrg.view-join.other | Permission for view other stats - when a player joins
 rrg.status | change the status of an report
-rrg.joinsilence | Permission for join in silence mode (whitout view stats of player)
