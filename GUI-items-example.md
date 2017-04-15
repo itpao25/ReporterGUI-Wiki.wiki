@@ -76,6 +76,19 @@ Using the option **save-coords** it will be possible reach the coords where the 
      enchant: KNOCKBACK, 2
      amout: 2
  ```
+* **nothing** - nothing (only for decoration)
+
+ ```
+   use-killaura: 
+     slot: 0
+     action: nothing
+     name: '&c&o&lUsing killaura'
+     lore:
+     - '&c>&9>&c> &2&oReport this player for use killaura'
+     id: 347
+     enchant: KNOCKBACK, 2
+     amout: 2
+ ```
 
 # Item & lore
 You can customize the items, through lore and id. <br />
