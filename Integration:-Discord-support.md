@@ -1,5 +1,5 @@
-<br />
 ## How to configure Reportergui with Discord?
+
 1. Visit the application page: https://discordapp.com/developers/applications/me and login into your Discord account
 2. Simple, create a new application "**New Application**"
 2. Now create "**Create a Bot User**". Copy the token "_Token:click to reveal_"
