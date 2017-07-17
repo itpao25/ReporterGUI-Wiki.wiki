@@ -1,5 +1,5 @@
-<br />
 ## How to configure Reportergui with Slack?
+
 1. Go here: https://my.slack.com/services/new/incoming-webhook and login into your Slack account
 2. Select your channel and go to next step (click the button submit)
 2. Copy your link "Webhook URL"
