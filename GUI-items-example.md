@@ -6,10 +6,10 @@ These examples can be set via [https://gist.github.com/itpao25/0885f3a9875bbcfc1
 <br /><br />
 # Options
 
-## OPTION - General reports
+## OPTION - General reports (report-general)
 
 Users can report a problem without indicating the offending player.<br />
-Using the command `report *` will open the classic gui.<br />
+Using the command `/report *` will open the classic gui.<br />
 You can specify which items are to be displayed for this type of report using the option **report-general**.<br />
 
 **Example:**<br />
@@ -28,7 +28,7 @@ You can specify which items are to be displayed for this type of report using th
       amout: 0
  ```
 
-## OPTION - Saves the coordinates
+## OPTION - Saves the coordinates (save-coords)
 
 It's possibile save the coordinates where the player has sent the report.<br />
 Using the option **save-coords** it will be possible reach the coords where the player has set the report.<br />
