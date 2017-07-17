@@ -49,6 +49,29 @@ Using the option **save-coords** it will be possible reach the coords where the 
       amout: 0
  ```
 
+## OPTION - Auto expiration (expire-time)
+
+It's possibile set a report as expired automatically.<br />
+More information: https://github.com/itpao25/ReporterGUI/wiki/Automatic-expiration-system<br />
+
+**Example:**<br />
+```
+   grief-general:
+      slot: 4
+      motivation: 'grief in the world (%world_from%)'
+      action: report
+      # auto expire after 5 minutes
+      expire-time: 5
+      name: '&e&o&lReport a grief'
+      permission: 'Reportergui.use'
+      lore:
+      - '&2Report a grief in the world'
+      itemtype: TNT
+      amout: 0
+ ```
+The option `expire-time` is mean as minutes after that the report is executed.<br />
+If you want that the report will be set as expired after 1 day you must set expire-time to 1440<br />
+
 # Actions
 
 * **close** - this action allows you to close the gui, then return to game
