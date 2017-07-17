@@ -9,6 +9,9 @@ task-expire-time:
     # time to check all active reports (in minutes)
     delay: 5
 ```
+Reload the plugin.
+![Screenshot](https://image.prntscr.com/image/6vkNmdZeQfKW4tM5L0f2rg.png)
+
 Next, you must configure each item. (Only the items with the option 'expire-time' will be able to use reports with this feature).<br />
 More info: https://github.com/itpao25/ReporterGUI/wiki/GUI-items-example#option---auto-expiration-expire-time
 
