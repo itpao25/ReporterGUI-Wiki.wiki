@@ -1,5 +1,5 @@
-<br />
 ## How to configure Reportergui with Telegram?
+
 1. Contact @botfather, and once you've created a bot and received your authorization token open the config file (config.yml) and set it.
 2. Remember to run the command **/setprivacy** from BotFather to set enable groups privacy
 2. Create your **own group** on telegram
