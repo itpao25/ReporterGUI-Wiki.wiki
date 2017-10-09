@@ -6,9 +6,7 @@ First of all, you have to import classes:<br />
 
 then:
 ```
-ReportManager report = new ReportManager();
-report.setReported(Player p);
-report.setReason(String reason);
+ReportManager report = new ReportManager(OfflinePlayer player, String reason);
 report.excute();
 ```
 
