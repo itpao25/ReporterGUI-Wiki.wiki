@@ -31,8 +31,8 @@ rrg search / s [-p] [page] &#60;text&#62;  | rrg.search | Search report using te
 rrg history [-sall] [today / yesterday / week / month] [page] | rrg.history | History of reports
 rrg tp <id report> | rrg.tp | Teleport on report location
 rrg reload| rrg.reload | Reload configuration
-rrg debug <on | off> | rrg.debug | Enable or disable debug mode for find errors
-rrg notify <on / off> | rrg.notiufy | Enable or disable chat notifications
+rrg debug <on / off> | rrg.debug | Enable or disable debug mode for find errors
+rrg notify <on / off> | rrg.notify | Enable or disable chat notifications
 ### Change status of an report
 command  | permission | description
 ------------- | ------------- | ---------------
